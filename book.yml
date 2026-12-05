@@ -1,0 +1,20 @@
+slug: maqasid-ali
+source_id: 19337
+source_key: "19337-fa-maqasede"
+title:
+  original: "مقاصد علیه در بیان مراد چهار آیه از قرآن کریم"
+  en: "Maqasid Ali"
+author:
+  original: "عبدالحسین امینی ( علامه امینی )"
+language: "fa"
+volume_count: 1
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
